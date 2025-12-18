@@ -1,0 +1,22 @@
+<style>
+    /* Style minimal untuk legend interaktif */
+    .legend-item {
+        transition: all 0.3s ease;
+        background: linear-gradient(to right, rgba(255,255,255,0.9), rgba(248,249,250,0.9));
+    }
+    
+    .legend-item:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        background: linear-gradient(to right, rgba(255,255,255,1), rgba(248,249,250,1));
+    }
+    
+    .legend-item-hidden {
+        opacity: 0.5;
+        background: linear-gradient(to right, rgba(220,220,220,0.7), rgba(235,235,235,0.7));
+    }
+    
+    .legend-item-hidden:hover {
+        opacity: 0.7;
+    }
+</style>
